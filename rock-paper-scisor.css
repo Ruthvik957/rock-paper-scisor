@@ -1,0 +1,93 @@
+/* Reset and basic setup */
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+h1{
+    background-color: #023047;
+    color: white;
+    height: 7rem;
+    line-height: 7rem;
+    font-size: 3rem;
+}
+
+/* Choices container */
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem; /* space between choices */
+    margin: 5rem 0 3rem 0;
+}
+
+/* Individual choice */
+.choice{
+    height: 150px;
+    width: 150px;
+    border-radius: 50%; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.choice:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+/* Images inside choices */
+.choice img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Scoreboard */
+.score-board{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    margin: 3rem 0;
+}
+
+/* Individual score styling */
+.score p:first-child {
+    font-size: 4rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+
+.score p {
+    font-size: 2rem;
+}
+
+/* Optional: Score card background */
+#yourScore, #computerScore {
+    padding: 1rem 2rem;
+    background-color: #f0f0f0;
+    border-radius: 1rem;
+}
+
+/* Message container */
+.msg-container{
+    margin: 5rem 0;
+}
+
+#msgContainer p {
+    font-size: 2rem;
+    font-weight: bold;
+    background-color: #023047;
+    color: white;
+    padding: 1rem;
+    display: inline;
+    border-radius: 1rem;
+}
